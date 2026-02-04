@@ -5,7 +5,7 @@ FROM debian:trixie-slim
 ARG SSH_PORT=2222
 
 # Install required packages
-RUN apt update \
+RUN DEBIAN_FRONTEND=noninteractive apt update \
     && apt -y upgrade \
     && apt install --no-install-recommends -y supervisor openssh-server corosync-qnetd \
     && apt -y autoremove \
