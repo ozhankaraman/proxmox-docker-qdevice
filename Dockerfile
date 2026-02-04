@@ -1,11 +1,11 @@
 # Use the base image
-FROM debian:bookworm-slim
+FROM debian:trixie-slim
 
 # Define build argument for SSH port (non-sensitive)
 ARG SSH_PORT=2222
 
 # Install required packages
-RUN apt update \
+RUN DEBIAN_FRONTEND=noninteractive apt update \
     && apt -y upgrade \
     && apt install --no-install-recommends -y supervisor openssh-server corosync-qnetd \
     && apt -y autoremove \

@@ -62,7 +62,7 @@ pvecm status
 ```
 
 ## Security Considerations
-- The Docker container runs an SSH server that permits root logins. Ensure that the NEW_ROOT_PASSWORD is strong and not hardcoded in the docker-compose.yml file to prevent security risks.
+- The Docker container runs an SSH server that permits root logins. Ensure that the ROOT_PASSWORD_HASH is strong and not hardcoded in the docker-compose.yml file to prevent security risks.
 - After the initial setup, consider restricting SSH access to the QDevice container by configuring firewall rules 
 
 ## Additional Notes

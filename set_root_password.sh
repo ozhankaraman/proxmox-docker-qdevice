@@ -1,4 +1,6 @@
-#!/bin/bash
+#!/bin/sh
+
+set -e
 
 # Example hash generation: openssl passwd -6 'rootpw'
 
